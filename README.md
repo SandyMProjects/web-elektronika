@@ -7,7 +7,7 @@ Aplikasi web berbasis **CodeIgniter 4** untuk mengelola operasional praktikum ha
 ### Autentikasi & Pendaftaran Praktikan
 | Halaman Login | Form Pendaftaran Praktikum |
 | :---: | :---: |
-| ![Halaman Login](docs/form-login.jpg) | ![Form Pendaftaran Praktikum](docs/form-sign-up.jpg) |
+| ![Halaman Login](docs/form-login.png) | ![Form Pendaftaran Praktikum](docs/form-sign-up.png) |
 
 ### Dashboard Multi-Role
 | Dashboard Admin & Asisten Lab | Dashboard Mahasiswa (Praktikan) |
